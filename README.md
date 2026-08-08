@@ -5,4 +5,4 @@
 ## Features - Personal Information - About Me - Education - Skills - Hobbies - Goals - Contact Information
 ## Technologies Used - HTML5 - CSS3
 ## Live Website 
-## GitHub Repository 
+## GitHub Repository https://github.com/janandreicruz87-gif/personal-info/tree/main
